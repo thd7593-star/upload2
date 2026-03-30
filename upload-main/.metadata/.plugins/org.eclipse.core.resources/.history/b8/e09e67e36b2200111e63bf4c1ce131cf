@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+	<h1>회원가입</h1>
+	<form id = "myForm" action="asd">
+	필수입력 : <input>
+	<hr>
+	글자수 : <input>
+	<button>가입</button>
+	</form>
+
+
+</body>
+</html>

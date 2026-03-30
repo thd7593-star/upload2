@@ -1,0 +1,32 @@
+
+function call() {
+
+
+
+    const i1El = document.querySelector("#i1");
+    const i2El = document.querySelector("#i2");
+    const i3El = document.querySelector("#i3");
+    const i4El = document.querySelector("#i4");
+    const i5El = document.querySelector("#i5");
+    const i6El = document.querySelector("#i6");
+
+	
+	
+	
+	if(isEmpty(i1El)){
+		alert('필수입력입니다!')
+		i1El.focus();
+		return;
+	}
+	
+	if(lessthan(i2El, 3)){
+		alert('글자수 오류입니다')
+		i2El.focus();
+		return;
+	}
+	
+	
+	
+	doucument.querySelector("#myForm").submit(); //제출하는것 
+	
+}

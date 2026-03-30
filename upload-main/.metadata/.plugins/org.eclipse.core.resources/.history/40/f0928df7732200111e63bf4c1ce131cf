@@ -1,0 +1,17 @@
+// 검사로직 정리하기 (lib라이브러리화 시킬거다)
+//json, cos, ojdbc....
+
+
+//일반적으로 유효성 검사하는 것들
+//함수형태로 정리해서 필요할때 사이트마다 맞춰쓰게 
+
+
+//문제가 있으면 true, 없으면 false 
+
+//<input>을 넣으면 .. 
+//거기에 글자가 없으면 true, 글자가 있으면 문제가 없는거니까 false 
+
+
+function isEmpty(input) {
+   return !input.value;
+    }

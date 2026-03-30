@@ -1,0 +1,35 @@
+package com.example.board.main;
+
+import java.sql.*;
+
+public class DBManeger {
+//    db랑 연결해주는용도
+
+    public static Connection connect() throws SQLException, SQLException {
+        String url = "jdbc:oracle:thin:@10.1.82.127:1521:XE";
+//  String url2 = "jdbc:oracle:thin:@eg6skguj9kvbijiu_medium?TNS_ADMIN=C:/mzz/Wallet_EG6SKGUJ9KVBIJIU";
+        return DriverManager.getConnection(url, "c##gh1004", "gh1004");
+    }
+
+    public static void close(Connection con, PreparedStatement ps, ResultSet rs) {
+        try {
+            if (rs != null) {
+                rs.close();
+            }
+
+            if(ps != null) {
+                ps.close();
+
+            }
+            if(con != null) {
+            //    con.close();
+            }
+
+
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
+    }
+
+
+}

@@ -1,0 +1,26 @@
+
+function call() {
+
+
+
+    const i1E1 = document.querySelector("#i1");
+    const i2E1 = document.querySelector("#i2");
+    const i3E1 = document.querySelector("#i3");
+    const i4E1 = document.querySelector("#i4");
+    const i5E1 = document.querySelector("#i5");
+    const i6E1 = document.querySelector("#i6");
+
+	
+	
+	
+	if(isEmpty(i1E1)){
+		alert('필수입력입니다!')
+		i1E1.focus();
+		return;
+	}
+	
+	
+	
+	doucument.querySelector("#myForm").submit(); //제출하는것 
+	
+}

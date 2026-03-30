@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<Script type="text/javascript" src="siteChk.js"></Script>
+<Script type="text/javascript" src="valid.js"></Script>
+<script type="text/javascript">
+	function test() {
+		let a = '';
+		if (a) {
+			alert('참')
+		} else {
+			alert('거짓')
+		}
+	}
+</script>
+<style>
+body {
+	background: #fff6fb;
+	font-family: 'Arial', sans-serif;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+
+/* 카드 느낌 */
+form {
+	background: #ffffff;
+	padding: 30px;
+	border-radius: 20px;
+	box-shadow: 0 8px 20px rgba(255, 182, 193, 0.3);
+	width: 300px;
+	text-align: center;
+}
+
+/* 제목 */
+h1 {
+	color: #ff7aa2;
+	margin-bottom: 20px;
+}
+
+/* 입력창 */
+input {
+	width: 90%;
+	padding: 10px;
+	margin: 10px 0;
+	border: 2px solid #ffd1dc;
+	border-radius: 15px;
+	outline: none;
+	transition: 0.3s;
+}
+
+/* 포커스 효과 */
+input:focus {
+	border-color: #ff7aa2;
+	box-shadow: 0 0 8px #ffd1dc;
+}
+
+/* 버튼 */
+button {
+	margin-top: 15px;
+	padding: 10px 20px;
+	border: none;
+	border-radius: 20px;
+	background: #ff7aa2;
+	color: white;
+	font-weight: bold;
+	cursor: pointer;
+	transition: 0.3s;
+}
+
+/* 버튼 호버 */
+button:hover {
+	background: #ff4f87;
+	transform: scale(1.05);
+}
+
+/* hr */
+hr {
+	border: none;
+	height: 1px;
+	background: #ffd1dc;
+	margin: 15px 0;
+}
+</style>
+</head>
+<body>
+	<button onclick="test()">test</button>
+	<form id="myForm" action="asd">
+		<h1>🎀회원가입🎀</h1>
+
+		필수입력 : <input id="i1" placeholder="필수입력, 5자이상, 한글x">
+		<hr>
+		글자수 : <input id="i2" placeholder="3자이상, 10글자까지">
+		<hr>
+		비밀번호 : <input id="i3" placeholder="5글자 이상, 대문자 , 숫자 포함하세요">
+		<hr>
+		비밀번호 확인 : <input id="i4" placeholder="비밀번호 재확인">
+		<hr>
+		숫자 : <input id="i5" placeholder="숫자만, 공백x">
+		<hr>
+		파일: <input type="file" id="i6">
+		<form id="myForm" action="result.html" onsubmit="return call()">
+    ...
+    <button type="submit">가입 💖</button>
+</form>
+	</form>
+
+
+</body>
+</html>
